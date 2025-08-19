@@ -1,0 +1,93 @@
+/* Background & font */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #58ffe0, #ACB6E5);
+  min-height: 100vh;
+}
+
+/* Main Container */
+.app-container {
+  text-align: center;
+  padding-bottom: 50px;
+}
+
+/* Navbar */
+.navbar {
+  background: #222;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  border-bottom: 2px solid #444;
+}
+.navbar a {
+  color: #bbb;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.navbar a:hover,
+.navbar a.active {
+  color: #ffd700;
+}
+
+/* Page Title */
+.page-title {
+  margin: 25px 0;
+  color: #222;
+}
+
+/* Candidate Cards */
+.candidate-card {
+  background: #fff;
+  width: 280px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  transition: transform 0.2s;
+}
+.candidate-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Vote Buttons */
+.vote-btn {
+  background: linear-gradient(45deg, #4facfe, #00f2fe);
+  border: none;
+  color: #fff;
+  font-size: 15px;
+  font-weight: bold;
+  padding: 10px 22px;
+  margin-top: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.vote-btn:hover {
+  background: linear-gradient(45deg, #43e97b, #38f9d7);
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  transform: scale(1.05);
+}
+
+/* Results Page */
+.results {
+  text-align: center;
+  margin-top: 40px;
+}
+.results p {
+  font-size: 18px;
+  margin: 10px 0;
+}
+.results strong {
+  font-size: 20px;
+  color: #222;
+}
+.leading {
+  font-size: 22px;
+  font-weight: bold;
+  color: #e63946;
+}
